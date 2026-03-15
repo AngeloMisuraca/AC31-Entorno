@@ -1,0 +1,17 @@
+C:\Users\angel\Desktop\PROYECTOS VSCODE\Entorn\AC31 Entorn\bin\Debug\net9.0\AC31.exe
+C:\Users\angel\Desktop\PROYECTOS VSCODE\Entorn\AC31 Entorn\bin\Debug\net9.0\AC31.deps.json
+C:\Users\angel\Desktop\PROYECTOS VSCODE\Entorn\AC31 Entorn\bin\Debug\net9.0\AC31.runtimeconfig.json
+C:\Users\angel\Desktop\PROYECTOS VSCODE\Entorn\AC31 Entorn\bin\Debug\net9.0\AC31.dll
+C:\Users\angel\Desktop\PROYECTOS VSCODE\Entorn\AC31 Entorn\bin\Debug\net9.0\AC31.pdb
+C:\Users\angel\Desktop\PROYECTOS VSCODE\Entorn\AC31 Entorn\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\angel\Desktop\PROYECTOS VSCODE\Entorn\AC31 Entorn\obj\Debug\net9.0\AC31.csproj.AssemblyReference.cache
+C:\Users\angel\Desktop\PROYECTOS VSCODE\Entorn\AC31 Entorn\obj\Debug\net9.0\AC31.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\angel\Desktop\PROYECTOS VSCODE\Entorn\AC31 Entorn\obj\Debug\net9.0\AC31.AssemblyInfoInputs.cache
+C:\Users\angel\Desktop\PROYECTOS VSCODE\Entorn\AC31 Entorn\obj\Debug\net9.0\AC31.AssemblyInfo.cs
+C:\Users\angel\Desktop\PROYECTOS VSCODE\Entorn\AC31 Entorn\obj\Debug\net9.0\AC31.csproj.CoreCompileInputs.cache
+C:\Users\angel\Desktop\PROYECTOS VSCODE\Entorn\AC31 Entorn\obj\Debug\net9.0\AC31.csproj.Up2Date
+C:\Users\angel\Desktop\PROYECTOS VSCODE\Entorn\AC31 Entorn\obj\Debug\net9.0\AC31.dll
+C:\Users\angel\Desktop\PROYECTOS VSCODE\Entorn\AC31 Entorn\obj\Debug\net9.0\refint\AC31.dll
+C:\Users\angel\Desktop\PROYECTOS VSCODE\Entorn\AC31 Entorn\obj\Debug\net9.0\AC31.pdb
+C:\Users\angel\Desktop\PROYECTOS VSCODE\Entorn\AC31 Entorn\obj\Debug\net9.0\AC31.genruntimeconfig.cache
+C:\Users\angel\Desktop\PROYECTOS VSCODE\Entorn\AC31 Entorn\obj\Debug\net9.0\ref\AC31.dll
